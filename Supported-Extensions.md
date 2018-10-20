@@ -12,7 +12,7 @@ Support for the following extensions can be enabled all at once via the `GL_ARB`
 | [GL_ARB_copy_buffer][12] | [`core_31.d`] | Promoted to core in OpenGL version 3.1 and loaded automatically when `GL_31` is enabled. |
 | [GL_ARB_debug_output][4] | [`arb_01.d`] | |
 | [GL_ARB_depth_buffer_float][5] | [`core_30.d`] | Promoted to core in OpenGL version 3.0 and loaded automatically when `GL_30` is enabled. |
-| [ARB_framebuffer_object][6] | [`core_30.d`] | Promoted to core in OpenGL version 3.0 and loaded automatically when `GL_30` is enabled. |
+| [GL_ARB_framebuffer_object][6] | [`core_30.d`] | Promoted to core in OpenGL version 3.0 and loaded automatically when `GL_30` is enabled. |
 | [GL_ARB_half_float_vertex][7] | [`core_30.d`] | Promoted to core in OpenGL version 3.0 and loaded automatically when `GL_30` is enabled. |
 | [GL_ARB_map_buffer_range][8] | [`core_30.d`] | Promoted to core in OpenGL version 3.0 and loaded automatically when `GL_30` is enabled. |
 | [GL_ARB_texture_compression_rgtc][9] | [`core_30.d`] | Promoted to core in OpenGL version 3.0 and loaded automatically when `GL_30` is enabled. |
